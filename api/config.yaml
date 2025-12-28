@@ -1,0 +1,6 @@
+database:
+  host: localhost
+  user: root
+  password: nueva_clave
+  database: tienda
+  port: 3306
